@@ -1,0 +1,40 @@
+.title {
+  color: white;
+  text-align: center;
+}
+body {
+  background-color: #2b5cac;
+}
+.car {
+  width: 500px;
+  height: 300px;
+  border-radius: 15px;
+}
+img {
+  margin: 0 auto;
+  display: block;
+}
+th {
+  color: white;
+  background-color: #ffae00;
+  text-align: center;
+  border: 2px solid white;
+}
+td {
+  color: white;
+  background-color: #008000;
+  text-align: center;
+  border: 2px solid white;
+}
+.qizil {
+  background-color: red;
+}
+table {
+  border-collapse: collapse;
+  width: 1500px;
+}
+.zamanaviymoshin {
+  width: 500px;
+  height: 250px;
+  border-radius: 15px;
+}
